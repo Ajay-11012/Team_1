@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | Project Paws</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="./login.css">
+  <link rel="stylesheet" href="./nav-bar.css">
+  <link rel="stylesheet" href="./footer.css">
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+</head>
+
+<body>
+
+<!-- ===== HEADER / NAVBAR ===== -->
+<header>
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <div class="brand">
+    <img src="https://i.postimg.cc/NjDChGWh/Whats-App-Image-2026-03-23-at-12-33-09.jpg" alt="logo">
+    <h1>Paws Rescue & Rehabilitation Program</h1>
+  </div>
+
+  <nav class="nav-links">
+    <a href="./homepage.html" class="active"><i class="fa-solid fa-house"></i>Home</a>
+    <a href="./aboutus-home.html"><i class="fa-solid fa-circle-info"></i>About Us</a>
+    <a href="./contact-home.html"><i class="fa-solid fa-envelope"></i>Contact</a>
+    <a href="#">Login / Signup</a>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-header">
+      <div class="brand">
+        <img src="https://i.postimg.cc/NjDChGWh/Whats-App-Image-2026-03-23-at-12-33-09.jpg" alt="logo">
+        <h1>Paws Rescue & Rehabilitation Program</h1>
+      </div>
+      <div class="close-btn" id="closeBtn">&times;</div>
+    </div>
+
+    <div class="mobile-links">
+    <a href="./homepage.html" class="active"><i class="fa-solid fa-house"></i>Home</a>
+    <a href="./aboutus-home.html"><i class="fa-solid fa-circle-info"></i>About Us</a>
+    <a href="./contact-home.html"><i class="fa-solid fa-envelope"></i>Contact</a>
+    <a href="#">Login / Signup</a>
+    </div>
+  </div>
+
+  <div class="overlay" id="overlay"></div>
+</header>
+
+
+<!-- ===== LOGIN SECTION ===== -->
+ <main>
+<div class="login-wrapper">
+  <div class="login-card">
+    <h1>Welcome Back</h1>
+    <p class="subtitle">Login to continue to Project Paws</p>
+
+    <form>
+
+      <!-- Email -->
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required id="email">
+      </div>
+
+      <!-- Password -->
+      <div class="input-group">
+        <label>Password</label>
+
+        <div class="password-box">
+          <input type="password" placeholder="Enter your password" required id="password">
+          <span class="toggle-password" onclick="togglePassword()">Show</span>
+        </div>
+
+      </div>
+
+      <!-- Notification -->
+      <p id="notification"></p>
+
+      <!-- Options -->
+      <div class="options">
+        <label class="remember">
+          <input type="checkbox"> Remember me
+        </label>
+        <a href="#" class="forgot">Forgot password?</a>
+      </div>
+
+      <button type="button" class="login-btn" onclick="login()">Login</button>
+
+      <p class="signup-text">
+        Don't have an account?
+        <a href="./registration.html">Sign up</a>
+      </p>
+
+    </form>
+  </div>
+</div>
+</main>
+
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-info">
+      <p>© 2026 Project Paws. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+<script src="./nav-bar.js"></script>
+
+<script>
+function login(){
+  let user_email = "karthik@gmail.com"
+  let user_password = "karthik123"
+
+  let admin_email = "admin@gmail.com"
+  let admin_password = "admin123"
+
+  let ngo_email = "ngo@gmail.com"
+  let ngo_password = "ngo123"
+
+  let rescue_email = "rescue@gmail.com"
+  let rescue_password = "rescue123"
+
+  let email = document.getElementById("email").value;
+  let password = document.getElementById("password").value;
+  
+  if (email === user_email && password === user_password){
+    window.location.href = "./User/user-home-page.html";
+  }
+  else if (email === admin_email && password === admin_password){
+    window.location.href = "./index-admin.html";
+  }
+  else if (email === ngo_email && password === ngo_password){
+    window.location.href = "./home-page-ngo.html";
+  }
+  else if (email === rescue_email && password === rescue_password){
+    window.location.href = "./rescue-home-page.html";
+  }
+  else{
+    document.getElementById("notification").innerHTML = "Invalid Credentials";
+    document.getElementById("notification").style.color = "red";
+  }
+}
+
+
+function togglePassword() {
+  const passwordInput = document.getElementById("password");
+  const toggleText = document.querySelector(".toggle-password");
+
+  if (passwordInput.type === "password") {
+    passwordInput.type = "text";
+    toggleText.innerText = "Hide";
+  } else {
+    passwordInput.type = "password";
+    toggleText.innerText = "Show";
+  }
+}
+</script>
+
+</body>
+</html>

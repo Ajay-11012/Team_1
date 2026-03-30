@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Paws Rescue & Rehabilitation Program/Available-Pets-for-Adoption</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./adoption-home.css">
+  <link rel="stylesheet" href="./nav-bar.css">
+  <link rel="stylesheet" href="./footer.css">
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+
+</head>
+<body>
+<header>
+  <!-- Hamburger (left) -->
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- Logo + Title -->
+  <div class="brand">
+    <img src="./logo.png" alt="logo">
+    <h1>Paws Rescue & Rehabilitation Program</h1>
+  </div>
+
+  <!-- Desktop Menu -->
+  <nav class="nav-links">
+    <a href="./user-home-page.html" class="active"><i class="fa-solid fa-house"></i>Home</a>
+    <a href="./user-aboutus.html"><i class="fa-solid fa-circle-info"></i>About Us</a>
+    <a href="./user-contact.html"><i class="fa-solid fa-envelope"></i>Contact</a>
+    <a href="./notification-user.html" class="notification-icon">
+    <i class="fa-solid fa-bell"></i>
+    <span class="notif-dot"></span>
+    </a>
+    <a href="./profile.html"><img src="./user-profile-img.png" alt="" width="10%"></a>
+  </nav>
+<!-- Mobile Slide Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-header">
+    <div class="brand">
+      <img src="./logo.png" alt="logo">
+      <h1>Paws Rescue & Rehabilitation Program</h1>
+    </div>
+    <div class="close-btn" id="closeBtn">&times;</div>
+  </div>
+
+  <div class="mobile-links">
+    <a href="./user-home-page.html" class="active"><i class="fa-solid fa-house"></i>Home</a>
+    <a href="./user-aboutus.html"><i class="fa-solid fa-circle-info"></i>About Us</a>
+    <a href="./user-contact.html"><i class="fa-solid fa-envelope"></i>Contact</a>
+    <a href="./notification-user.html" class="notification-icon">
+    <i class="fa-solid fa-bell"></i>
+    <span class="notif-dot">notifications</span>
+    </a>
+    <a href="./profile.html" style="display: flex;"><img src="./user-profile-img.png" alt="" width="10%" >ajay.example@gmail.com</a>
+  </div>
+</div>
+
+<div class="overlay" id="overlay"></div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="pets-hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>Available Pets for Adoption</h1>
+    <p>Give a loving home to animals who need you</p>
+  </div>
+</section>
+
+<!-- ===== INTRO ===== -->
+<section class="pets-info">
+  <h2>Meet Our Lovely Friends</h2>
+  <p>
+    These rescued animals are healthy, vaccinated, and ready to be adopted.
+    Each adoption gives a street animal a second chance at a safe and happy life.
+  </p>
+</section>
+
+<!-- ===== PET CARDS ===== -->
+<section class="pets-list">
+
+  <div class="pet-card">
+    <img src="./Dog image.png" alt="Dog">
+    <h3>Bruno</h3>
+    <p>🐶 Dog • Male</p>
+    <p>🎂 Age: 2 Years</p>
+    <p class="status available">Available</p>
+    <a href="./pet-application-form.html"><button>Adopt Me</button></a>
+  </div>
+
+  <div class="pet-card">
+    <img src="./cat1.png" alt="Cat">
+    <h3>Luna</h3>
+    <p>🐱 Cat • Female</p>
+    <p>🎂 Age: 1.5 Years</p>
+    <p class="status available">Available</p>
+    <a href="./pet-application-form.html"><button>Adopt Me</button></a>
+  </div>
+
+  <div class="pet-card">
+    <img src="./parrot1.png" alt="Dog">
+    <h3>Rocky</h3>
+    <p>🐶 Dog • Male</p>
+    <p>🎂 Age: 3 Years</p>
+    <p class="status pending">Pending</p>
+    <button disabled>Request Sent</button>
+  </div>
+
+  <div class="pet-card">
+    <img src="./dog2.png" alt="Cat">
+    <h3>Milo</h3>
+    <p>🐱 Cat • Male</p>
+    <p>🎂 Age: 1 Year</p>
+    <p class="status available">Available</p>
+    <a href="./pet-application-form.html"><button>Adopt Me</button></a>
+  </div>
+
+  <div class="pet-card">
+    <img src="./Rabbit.png" alt="Puppy">
+    <h3>Bella</h3>
+    <p>🐶 Puppy • Female</p>
+    <p>🎂 Age: 6 Months</p>
+    <p class="status available">Available</p>
+    <a href="./pet-application-form.html"><button>Adopt Me</button></a>
+  </div>
+
+  <div class="pet-card">
+    <img src="./cat2.png
+    " alt="Cat">
+    <h3>Snowy</h3>
+    <p>🐱 Cat • Female</p>
+    <p>🎂 Age: 2 Years</p>
+    <p class="status adopted">Adopted</p>
+    <button disabled>Adopted</button>
+  </div>
+
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-info">
+      <p>© 2026 My Project. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="./nav-bar.js"></script>
+
+</body>
+</html>
